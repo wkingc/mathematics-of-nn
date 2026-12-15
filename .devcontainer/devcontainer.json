@@ -4,7 +4,7 @@
   "remoteUser": "ubuntu",
   "customizations": {
     "vscode": {
-      "extensions": ["openai.chatgpt", "quarto.quarto", "ms-python.python"],
+      "extensions": ["openai.chatgpt", "quarto.quarto", "ms-python.python", "REditorSupport.r"],
       "settings": { "python.defaultInterpreterPath": "/home/ubuntu/venv/bin/python" }
     }
   },
