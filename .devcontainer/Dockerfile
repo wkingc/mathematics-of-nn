@@ -13,7 +13,7 @@ RUN ln -s /usr/local/lib/node_modules/@openai/codex/bin/codex.js /usr/local/bin/
     && apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
        curl git openssh-client libuv1-dev libsqlite3-0 libexpat1 libffi8 libbz2-1.0 liblzma5 \
-       libpng-dev libgomp1 texlive-latex-extra texlive-luatex \
+       libpng-dev pkg-config libxml2-dev libicu-dev libgomp1 texlive-latex-extra texlive-luatex \
        texlive-fonts-recommended lmodern \
     && rm -rf /var/lib/apt/lists/* \
     && (id ubuntu || useradd -m -s /bin/bash ubuntu)

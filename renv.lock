@@ -69,6 +69,13 @@
       ],
       "Hash": "5edb675b7baa6e9a0d86dd2c28de1676"
     },
+    "brew": {
+      "Package": "brew",
+      "Version": "1.0-10",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": []
+    },
     "bslib": {
       "Package": "bslib",
       "Version": "0.10.0",
@@ -102,6 +109,18 @@
       ],
       "Hash": "cd9a672193789068eb5a2aad65a0dedf"
     },
+    "callr": {
+      "Package": "callr",
+      "Version": "3.8.0",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "otel",
+        "processx",
+        "R6",
+        "utils"
+      ]
+    },
     "cli": {
       "Package": "cli",
       "Version": "3.6.6",
@@ -112,6 +131,38 @@
         "utils"
       ],
       "Hash": "a73d822b669d443ff8de6928f9c49850"
+    },
+    "collections": {
+      "Package": "collections",
+      "Version": "0.3.12",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": []
+    },
+    "commonmark": {
+      "Package": "commonmark",
+      "Version": "2.0.0",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": []
+    },
+    "cpp11": {
+      "Package": "cpp11",
+      "Version": "0.5.5",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": []
+    },
+    "desc": {
+      "Package": "desc",
+      "Version": "1.4.3",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "cli",
+        "R6",
+        "utils"
+      ]
     },
     "digest": {
       "Package": "digest",
@@ -163,6 +214,15 @@
         "methods"
       ],
       "Hash": "09278623bca442bc53b0940ffa2f6d87"
+    },
+    "glue": {
+      "Package": "glue",
+      "Version": "1.8.1",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "methods"
+      ]
     },
     "here": {
       "Package": "here",
@@ -237,6 +297,29 @@
       ],
       "Hash": "27682babb50f03b6eb7939ea69ec79ca"
     },
+    "languageserver": {
+      "Package": "languageserver",
+      "Version": "0.3.22",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "callr",
+        "collections",
+        "digest",
+        "fs",
+        "jsonlite",
+        "parallel",
+        "processx",
+        "ps",
+        "R6",
+        "roxygen2",
+        "stringi",
+        "tools",
+        "utils",
+        "xml2",
+        "xmlparsedata"
+      ]
+    },
     "lattice": {
       "Package": "lattice",
       "Version": "0.23-1",
@@ -285,6 +368,45 @@
       ],
       "Hash": "0ec19f34c72fab674d8f2b4b1c6410e1"
     },
+    "otel": {
+      "Package": "otel",
+      "Version": "0.3.0",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": []
+    },
+    "pkgbuild": {
+      "Package": "pkgbuild",
+      "Version": "1.4.8",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "callr",
+        "cli",
+        "desc",
+        "processx",
+        "R6"
+      ]
+    },
+    "pkgload": {
+      "Package": "pkgload",
+      "Version": "1.5.3",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "cli",
+        "desc",
+        "fs",
+        "glue",
+        "lifecycle",
+        "methods",
+        "pkgbuild",
+        "processx",
+        "rlang",
+        "rprojroot",
+        "utils"
+      ]
+    },
     "png": {
       "Package": "png",
       "Version": "0.1-9",
@@ -295,6 +417,26 @@
       ],
       "Hash": "961c433971606243a724eb19b1075e60"
     },
+    "processx": {
+      "Package": "processx",
+      "Version": "3.10.0",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "ps",
+        "R6",
+        "utils"
+      ]
+    },
+    "ps": {
+      "Package": "ps",
+      "Version": "1.9.3",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "utils"
+      ]
+    },
     "rappdirs": {
       "Package": "rappdirs",
       "Version": "0.3.4",
@@ -304,6 +446,16 @@
         "R"
       ],
       "Hash": "f146a5bfc94db048309712535d4d0aee"
+    },
+    "rdtools": {
+      "Package": "rdtools",
+      "Version": "0.1.0",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "stats",
+        "tools"
+      ]
     },
     "renv": {
       "Package": "renv",
@@ -371,6 +523,30 @@
       ],
       "Hash": "f34039d57d861d2869cbf9be813ed08e"
     },
+    "roxygen2": {
+      "Package": "roxygen2",
+      "Version": "8.1.2",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "brew",
+        "cli",
+        "commonmark",
+        "cpp11",
+        "desc",
+        "knitr",
+        "lifecycle",
+        "methods",
+        "pkgload",
+        "R6",
+        "rdtools",
+        "rlang",
+        "stats",
+        "utils",
+        "withr",
+        "xml2"
+      ]
+    },
     "rprojroot": {
       "Package": "rprojroot",
       "Version": "2.1.1",
@@ -394,6 +570,17 @@
         "rlang"
       ],
       "Hash": "3fb78d066fb92299b1d13f6a7c9a90a8"
+    },
+    "stringi": {
+      "Package": "stringi",
+      "Version": "1.8.9",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "stats",
+        "tools",
+        "utils"
+      ]
     },
     "tinytex": {
       "Package": "tinytex",
@@ -429,6 +616,24 @@
         "tools"
       ],
       "Hash": "476c8908ae56baf122e69bb2c2d9f631"
+    },
+    "xml2": {
+      "Package": "xml2",
+      "Version": "1.6.0",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": [
+        "cli",
+        "methods",
+        "rlang"
+      ]
+    },
+    "xmlparsedata": {
+      "Package": "xmlparsedata",
+      "Version": "1.0.5",
+      "Source": "Repository",
+      "Repository": "CRAN",
+      "Requirements": []
     },
     "yaml": {
       "Package": "yaml",
