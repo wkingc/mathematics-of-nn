@@ -8,10 +8,10 @@ flatbuffers==25.9.23
 fonttools==4.60.1
 gast==0.6.0
 google-pasta==0.2.0
-grpcio==1.75.1
-h5py==3.15.0
+grpcio==1.86.1
+h5py==3.15.1
 idna==3.11
-keras==3.11.3
+keras==3.16.0
 kiwisolver==1.4.9
 libclang==18.1.1
 Markdown==3.9
@@ -41,7 +41,7 @@ six==1.17.0
 sympy==1.14.0
 tensorboard==2.20.0
 tensorboard-data-server==0.7.2
-tensorflow==2.20.0
+tensorflow==2.22.0
 termcolor==3.1.0
 typing_extensions==4.15.0
 tzdata==2025.2

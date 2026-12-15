@@ -1,0 +1,12 @@
+{
+  "name": "Mathematics of Neural Networks",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": ["openai.chatgpt", "quarto.quarto", "ms-python.python"],
+      "settings": { "python.defaultInterpreterPath": "/home/ubuntu/venv/bin/python" }
+    }
+  },
+  "postCreateCommand": "python -m pip install -r requirements.txt && MAKEFLAGS=-j2 Rscript --vanilla -e 'source(\"renv/activate.R\"); renv::restore(prompt = FALSE)'"
+}

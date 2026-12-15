@@ -18,7 +18,7 @@ csl: ./csl/apa-numeric-superscript-brackets.csl
 # Why Learn the Mathematics of Deep Learning?
 
 <!--
-This presentation used python 3.12.12.
+The dev container uses Python 3.14.11.
 
 - Beamer in R markdown:  https://bookdown.org/yihui/rmarkdown/beamer-presentation.html
 - Beamer Theme Matrix:  https://mpetroff.net/files/beamer-theme-matrix/
@@ -738,7 +738,7 @@ if not updatew.is_file():
     plt.clf()
     _ = plt.grid(False)
     _ = plt.figure(facecolor='white')
-    _ = plt.title("$e = w^2$ and $\\frac{\partial e}{\partial w} = 2w$: $w_{u}$ if the Learning Rate is 0.3")
+    _ = plt.title("$e = w^2$ and $\\frac{\\partial e}{\\partial w} = 2w$: $w_{u}$ if the Learning Rate is 0.3")
     _ = plt.axis((-0.8, 0.8, -0.01, 0.5))
     _ = plt.plot(x_num, y_num, color = "black")
     _ = plt.axline((-0.5, y_f(-0.5)), slope = dy_f(-0.5), color = "blue")

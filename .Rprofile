@@ -1,4 +1,6 @@
 source("renv/activate.R")
 
 library("reticulate")
-use_virtualenv("./.venv", required = TRUE)
+if (!nzchar(Sys.getenv("RETICULATE_PYTHON"))) {
+  use_virtualenv("./.venv", required = TRUE)
+}
