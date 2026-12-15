@@ -11,6 +11,8 @@ to pick up runtime upgrades.
 
 The first setup downloads Quarto and LaTeX, installs Python 3.14.11 packages
 from `requirements.txt`, and restores R 4.6.2 packages from `renv.lock`.
+VS Code waits for this setup to finish before connecting; the initial restore
+can take a while. If setup fails, check the Dev Containers creation log.
 The container keeps both package libraries outside the checkout, so you can
 keep using your local `.venv`. Python 3.14 is the newest version with a
 [TensorFlow 2.22.0 Linux ARM64 wheel](https://pypi.org/project/tensorflow/2.22.0/#files).

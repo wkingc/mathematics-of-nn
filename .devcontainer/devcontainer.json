@@ -8,5 +8,6 @@
       "settings": { "python.defaultInterpreterPath": "/home/ubuntu/venv/bin/python" }
     }
   },
-  "postCreateCommand": "python -m pip install -r requirements.txt && MAKEFLAGS=-j2 Rscript --vanilla -e 'source(\"renv/activate.R\"); renv::restore(prompt = FALSE)'"
+  "postCreateCommand": "python -m pip install -r requirements.txt && MAKEFLAGS=-j2 Rscript --vanilla -e 'source(\"renv/activate.R\"); renv::restore(prompt = FALSE)'",
+  "waitFor": "postCreateCommand"
 }
